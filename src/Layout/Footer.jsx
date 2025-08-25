@@ -1,0 +1,14 @@
+// Footer.jsx
+function Footer() {
+  return (
+    <footer className="bg-dark text-white text-center py-3 mt-auto">
+      <div className="container">
+        <p className="mb-0 small">
+          &copy; {new Date().getFullYear()} ShopZone. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  );
+}
+
+export default Footer;
